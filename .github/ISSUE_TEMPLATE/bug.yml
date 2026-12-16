@@ -1,0 +1,26 @@
+name: Ошибка перевода или лаунчера
+description: Сообщите, где возникла ошибка и как её повторить
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: "Обращение публичное. Уберите личные данные, сообщения чата и имена персонажей. Не прикладывайте полный журнал."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести
+      description: Укажите окно, задание или имя предмета, ваши действия и ожидаемый результат.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло
+      description: При желании перетащите сюда скриншот с закрытыми личными данными.
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Сведения о сборке
+      description: Вставьте сводку из меню «Сервис» или напишите номер версии, язык и настройки.
