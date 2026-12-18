@@ -1,0 +1,74 @@
+Лицензия WakfuRU для личного использования
+Версия 1.0 · Русский
+
+1. На что распространяется лицензия
+
+Kwuwa предоставляет эту лицензию только в пределах принадлежащих ему прав на оригинальный вклад в WakfuRU. Он включает охраняемые элементы русского перевода и его редакторской обработки, код лаунчера и установщика, собственное оформление и документацию проекта. При разработке и переводе использовался искусственный интеллект. Все права, которые прямо не предоставлены здесь, сохраняются за их обладателями.
+
+2. Что можно делать
+
+Вы можете бесплатно скачивать, устанавливать и использовать WakfuRU для личных некоммерческих целей, создавать резервные копии и изменять свою копию для себя. Это неисключительное разрешение действует во всём мире в течение срока действия соответствующих прав при соблюдении условий лицензии.
+
+Чтобы поделиться русификатором, отправьте ссылку на официальный репозиторий или страницу выпуска в нём.
+
+https://github.com/Kwuwa/WakfuRU
+
+3. Для чего нужно разрешение
+
+Без предварительного письменного согласия Kwuwa нельзя продавать WakfuRU, брать плату за доступ к нему или иным образом использовать его в коммерческих целях. Нельзя распространять файлы проекта целиком или по частям, размещать их на зеркалах, включать в сборки, публиковать перепакованные или изменённые версии без такого согласия. Это относится и к бесплатной раздаче.
+
+Сохраняйте эту лицензию, сведения об авторах и уведомления о правах. Не выдавайте чужую работу за свою или изменённую версию за официальный выпуск проекта. Запросить разрешение можно у Kwuwa через раздел Issues официального репозитория.
+
+4. Права третьих лиц и исключения
+
+WakfuRU — независимый неофициальный проект. Права на WAKFU, исходные игровые тексты, персонажей, графику, видео, музыку и товарные знаки принадлежат Ankama и другим правообладателям. Эта лицензия не даёт разрешения изменять клиент игры или распространять материалы правообладателей. Соблюдайте условия использования игры.
+
+Шрифты и другие сторонние компоненты сохраняют собственные лицензии. Сведения о шрифтах и тексты их лицензий находятся в FONTS.txt и data/fonts/licenses в архиве.
+
+Эти условия не ограничивают права, которые нельзя исключить по закону, или разрешения, предоставленные условиями GitHub для размещения, просмотра и создания форков публичного репозитория на платформе.
+
+5. Гарантии и ответственность
+
+WakfuRU предоставляется «как есть». Совместимость с обновлениями игры и отсутствие ошибок не гарантируются. В пределах, допускаемых законом, авторы и участники проекта не отвечают за ущерб от использования WakfuRU или невозможности его использовать.
+
+6. Языковые версии
+
+Русский и английский тексты выражают одни и те же условия. В случае расхождений приоритет имеет русский текст в пределах, допускаемых законом.
+
+
+WakfuRU Personal Use License
+Version 1.0 · English
+
+1. Scope
+
+Kwuwa grants this license only to the extent of the rights Kwuwa holds in original contributions to WakfuRU. These include protected elements of the Russian translation and its editing, launcher and installer code, original project artwork and documentation. Artificial intelligence was used in development and translation. All rights not expressly granted here remain with their holders.
+
+2. Permitted use
+
+You may download, install and use WakfuRU free of charge for personal, non-commercial purposes, make backup copies and modify your copy for your own private use. This non-exclusive permission applies worldwide for the duration of the relevant rights as long as you comply with this license.
+
+To share WakfuRU, send a link to the official repository or to a release page in that repository.
+
+https://github.com/Kwuwa/WakfuRU
+
+3. Uses requiring permission
+
+Without prior written permission from Kwuwa, you may not sell WakfuRU, charge for access or otherwise use it commercially. You also need that permission to distribute project files in whole or in part, host mirrors, include the files in bundles or publish repackaged or modified versions. This applies even when distribution is free.
+
+Keep this license, author credits and rights notices intact. Do not claim another person's work as your own or present a modified version as an official project release. You can request permission from Kwuwa through the Issues section of the official repository.
+
+4. Third-party rights and exceptions
+
+WakfuRU is an independent, unofficial project. Rights in WAKFU, original game texts, characters, artwork, video, music and trademarks belong to Ankama and other rights holders. This license does not grant permission to modify the game client or distribute those rights holders' materials. Follow the game's terms of use.
+
+Fonts and other third-party components retain their own licenses. Font information and license texts are included in FONTS.txt and data/fonts/licenses in the archive.
+
+These terms do not restrict rights that cannot be waived by law or permissions granted by GitHub's terms for hosting, viewing and forking the public repository on the platform.
+
+5. Warranty and liability
+
+WakfuRU is provided “as is”. Compatibility with game updates and error-free operation are not guaranteed. To the extent permitted by law, the project's authors and contributors are not liable for damage arising from the use of WakfuRU or the inability to use it.
+
+6. Language versions
+
+The Russian and English texts express the same terms. If they differ, the Russian text prevails to the extent permitted by law.

@@ -24,6 +24,14 @@
 
 Откройте «Сервис» → «Сообщить об ошибке». Вставьте краткую сводку в [новое обращение](https://github.com/Kwuwa/WakfuRU/issues/new?template=bug.yml). Напишите, что произошло и как повторить ошибку. Скриншот можно перетащить в поле описания. Обращения публичны. Закройте личные данные, имена персонажей и чат, не прикладывайте полный журнал.
 
+## Лицензия / License
+
+[Условия WakfuRU на русском и английском / WakfuRU license in Russian and English](./LICENSE)
+
+Бесплатно для личного некоммерческого использования. Делитесь [официальной ссылкой](https://github.com/Kwuwa/WakfuRU). Продажа, перепубликация файлов и распространение изменённых сборок требуют предварительного письменного согласия Kwuwa. Для материалов Ankama и сторонних компонентов действуют отдельные условия.
+
+Free for personal, non-commercial use. Share the [official link](https://github.com/Kwuwa/WakfuRU). Selling, rehosting files or distributing modified builds requires prior written permission from Kwuwa. Separate terms apply to Ankama materials and third-party components.
+
 ## Участники
 
 Автор идеи и правки — Kwuwa. Разработка и перевод с помощью ИИ — Claude Code. Дальнейшая вычитка и доработка лаунчера — Codex.
